@@ -1,0 +1,6 @@
+.venv/
+.env
+TestData.xlsx
+__pycache__/
+.pytest_cache/
+.idea/
